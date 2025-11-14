@@ -1,0 +1,15 @@
+{
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "hostRequirements": {
+    "cpus": 8,
+    "memory": "16gb"
+  },
+  "postCreateCommand": "sudo apt update && sudo apt install -y git build-essential bison flex libssl-dev libncurses5-dev bc zlib1g-dev ccache python3-is-python3 curl wget",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-vscode.cpptools"
+      ]
+    }
+  }
+}
